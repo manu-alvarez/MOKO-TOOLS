@@ -1387,6 +1387,239 @@
           "shortcut": "password.new"
         }
       ]
+    },
+    {
+      "id": "portal-ia-gratis",
+      "name": "IA y plataformas · consulta condiciones",
+      "icon": "🧠",
+      "tools": [
+        {
+          "id": "portal-chatgpt",
+          "name": "ChatGPT",
+          "url": "https://chat.openai.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-claude",
+          "name": "Claude",
+          "url": "https://claude.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-gemini",
+          "name": "Google Gemini",
+          "url": "https://gemini.google.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "groq-cloud",
+          "name": "Groq Cloud Console",
+          "url": "https://console.groq.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-huggingface",
+          "name": "HuggingFace Chat",
+          "url": "https://huggingface.co/chat",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "ai-studio",
+          "name": "Google AI Studio",
+          "url": "https://aistudio.google.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-perplexity",
+          "name": "Perplexity AI",
+          "url": "https://perplexity.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "poe",
+          "name": "Poe by Quora",
+          "url": "https://poe.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "openrouter",
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-notebooklm",
+          "name": "NotebookLM",
+          "url": "https://notebooklm.google.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "url": "https://elevenlabs.io",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "bolt",
+          "name": "Bolt.new",
+          "url": "https://bolt.new",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": "bolt.new"
+        },
+        {
+          "id": "v0",
+          "name": "v0.dev",
+          "url": "https://v0.dev",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "lovable",
+          "name": "Lovable",
+          "url": "https://lovable.dev",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "cursor",
+          "name": "Cursor",
+          "url": "https://cursor.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "windsurf",
+          "name": "Windsurf",
+          "url": "https://windsurf.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "mistral",
+          "name": "Mistral AI",
+          "url": "https://chat.mistral.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "portal-deepseek",
+          "name": "DeepSeek",
+          "url": "https://chat.deepseek.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "suno",
+          "name": "Suno AI",
+          "url": "https://suno.com",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "ideogram",
+          "name": "Ideogram",
+          "url": "https://ideogram.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "gamma",
+          "name": "Gamma",
+          "url": "https://gamma.app",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        },
+        {
+          "id": "leonardo",
+          "name": "Leonardo AI",
+          "url": "https://leonardo.ai",
+          "description": "Acceso al sitio del proveedor; verifica disponibilidad, precios y condiciones vigentes.",
+          "shortcut": ""
+        }
+      ],
+      "description": "Accesos adicionales del catálogo MSBross; no implican disponibilidad gratuita ni integración local."
+    },
+    {
+      "id": "portal-hacking-seguridad",
+      "name": "Hacking & Seguridad",
+      "icon": "🛡️",
+      "tools": [
+        {
+          "id": "censys",
+          "name": "Censys",
+          "url": "https://search.censys.io",
+          "description": "Escáner de infraestructura e inventario de activos.",
+          "shortcut": ""
+        },
+        {
+          "id": "haveibeenpwned",
+          "name": "Have I Been Pwned",
+          "url": "https://haveibeenpwned.com",
+          "description": "Comprueba si tu email aparece en filtraciones de datos.",
+          "shortcut": ""
+        },
+        {
+          "id": "urlscan",
+          "name": "URLScan.io",
+          "url": "https://urlscan.io",
+          "description": "Escanea y analiza URLs sospechosas de forma segura.",
+          "shortcut": ""
+        },
+        {
+          "id": "securityheaders",
+          "name": "Security Headers",
+          "url": "https://securityheaders.com",
+          "description": "Audita las cabeceras de seguridad HTTP de cualquier sitio.",
+          "shortcut": ""
+        },
+        {
+          "id": "cyberchef",
+          "name": "CyberChef",
+          "url": "https://gchq.github.io/CyberChef",
+          "description": "Navaja suiza de encoding, crypto y análisis de datos.",
+          "shortcut": ""
+        },
+        {
+          "id": "pentest-tools",
+          "name": "Pentest-Tools",
+          "url": "https://pentest-tools.com",
+          "description": "Suite online de herramientas de pentesting.",
+          "shortcut": ""
+        },
+        {
+          "id": "exploit-db",
+          "name": "Exploit-DB",
+          "url": "https://exploit-db.com",
+          "description": "Base de datos pública de exploits y vulnerabilidades.",
+          "shortcut": ""
+        },
+        {
+          "id": "caido",
+          "name": "Caido",
+          "url": "https://caido.io",
+          "description": "Proxy de interceptación HTTP moderno (alternativa a Burp).",
+          "shortcut": ""
+        },
+        {
+          "id": "nuclei-cloud",
+          "name": "ProjectDiscovery Cloud",
+          "url": "https://cloud.projectdiscovery.io",
+          "description": "Escaneo de vulnerabilidades con Nuclei en la nube.",
+          "shortcut": ""
+        }
+      ],
+      "description": "Accesos adicionales del catálogo MSBross; no implican disponibilidad gratuita ni integración local."
     }
   ]
 }

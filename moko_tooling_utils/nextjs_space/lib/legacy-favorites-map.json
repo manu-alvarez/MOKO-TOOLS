@@ -1,0 +1,501 @@
+{
+  "Word": [
+    "word"
+  ],
+  "Excel": [
+    "excel"
+  ],
+  "Powerpoint": [
+    "powerpoint"
+  ],
+  "Ppt": [
+    "ppt"
+  ],
+  "Onenote": [
+    "onenote"
+  ],
+  "Outlook": [
+    "outlook"
+  ],
+  "Todo": [
+    "todo"
+  ],
+  "Teams": [
+    "teams"
+  ],
+  "Meeting": [
+    "meeting"
+  ],
+  "Whiteboard": [
+    "whiteboard"
+  ],
+  "Docs": [
+    "docs"
+  ],
+  "Sheets": [
+    "sheets"
+  ],
+  "Slides": [
+    "slides"
+  ],
+  "Forms": [
+    "forms"
+  ],
+  "Sites": [
+    "sites"
+  ],
+  "Site": [
+    "site"
+  ],
+  "Cal": [
+    "cal"
+  ],
+  "Meet": [
+    "meet"
+  ],
+  "Keep": [
+    "keep"
+  ],
+  "Drawings": [
+    "drawings"
+  ],
+  "Script": [
+    "script"
+  ],
+  "Mail": [
+    "mail"
+  ],
+  "Notion": [
+    "notion"
+  ],
+  "Coda": [
+    "coda"
+  ],
+  "Wiki": [
+    "wiki"
+  ],
+  "Canva": [
+    "canva"
+  ],
+  "Figma": [
+    "figma"
+  ],
+  "Figjam": [
+    "figjam"
+  ],
+  "Resume": [
+    "resume"
+  ],
+  "Cv": [
+    "cv"
+  ],
+  "Logo": [
+    "logo"
+  ],
+  "Poster": [
+    "poster"
+  ],
+  "Video": [
+    "video"
+  ],
+  "Edit": [
+    "edit"
+  ],
+  "Draw": [
+    "draw"
+  ],
+  "Diagram": [
+    "diagram"
+  ],
+  "Flow": [
+    "flow"
+  ],
+  "Font": [
+    "font"
+  ],
+  "Svg": [
+    "svg"
+  ],
+  "Canvas": [
+    "canvas"
+  ],
+  "Replit": [
+    "replit"
+  ],
+  "Repl": [
+    "repl"
+  ],
+  "Stackblitz": [
+    "stackblitz"
+  ],
+  "Repo": [
+    "repo"
+  ],
+  "Gist": [
+    "gist"
+  ],
+  "Codespaces": [
+    "codespaces"
+  ],
+  "Github": [
+    "github"
+  ],
+  "Js": [
+    "js"
+  ],
+  "Ts": [
+    "ts"
+  ],
+  "Node": [
+    "node"
+  ],
+  "Python": [
+    "python"
+  ],
+  "Sql": [
+    "sql"
+  ],
+  "Dev": [
+    "dev"
+  ],
+  "Data": [
+    "data"
+  ],
+  "Uuid": [
+    "uuid"
+  ],
+  "Dns": [
+    "dns"
+  ],
+  "Ping": [
+    "ping"
+  ],
+  "Http": [
+    "http"
+  ],
+  "Identity": [
+    "identity"
+  ],
+  "Webhook": [
+    "webhook"
+  ],
+  "Cron": [
+    "cron"
+  ],
+  "Container": [
+    "container"
+  ],
+  "Db": [
+    "db"
+  ],
+  "Workers": [
+    "workers"
+  ],
+  "Deploy": [
+    "deploy"
+  ],
+  "Zoom": [
+    "zoom"
+  ],
+  "Recording": [
+    "recording"
+  ],
+  "Buffer": [
+    "buffer"
+  ],
+  "Post": [
+    "post"
+  ],
+  "Tweet": [
+    "tweet"
+  ],
+  "Story": [
+    "story"
+  ],
+  "Blog": [
+    "blog"
+  ],
+  "Invoice": [
+    "invoice"
+  ],
+  "Payment": [
+    "payment"
+  ],
+  "Pay": [
+    "pay"
+  ],
+  "Llc": [
+    "llc"
+  ],
+  "Bill": [
+    "bill"
+  ],
+  "Inv": [
+    "inv"
+  ],
+  "Nda": [
+    "nda"
+  ],
+  "Notary": [
+    "notary"
+  ],
+  "Link": [
+    "link"
+  ],
+  "Bio": [
+    "bio"
+  ],
+  "Qr": [
+    "qr"
+  ],
+  "Bit": [
+    "bit"
+  ],
+  "Is Gd": [
+    "is-gd"
+  ],
+  "Compress": [
+    "compress"
+  ],
+  "Timer": [
+    "timer"
+  ],
+  "Poll": [
+    "poll"
+  ],
+  "Quiz": [
+    "quiz"
+  ],
+  "Survey": [
+    "survey"
+  ],
+  "Plan": [
+    "plan"
+  ],
+  "Roadmap": [
+    "roadmap"
+  ],
+  "Track": [
+    "track"
+  ],
+  "New": [
+    "new"
+  ],
+  "Prompt": [
+    "prompt"
+  ],
+  "Claude": [
+    "claude",
+    "portal-claude"
+  ],
+  "Gemini": [
+    "gemini"
+  ],
+  "Copilot": [
+    "copilot"
+  ],
+  "Ai": [
+    "ai"
+  ],
+  "Chat": [
+    "chat"
+  ],
+  "Image": [
+    "image"
+  ],
+  "Bot": [
+    "bot"
+  ],
+  "Zap": [
+    "zap"
+  ],
+  "Viewdns Info": [
+    "viewdns-info"
+  ],
+  "Browserling Com": [
+    "browserling-com"
+  ],
+  "Play Js Org": [
+    "play-js-org"
+  ],
+  "Sqlfiddle Com": [
+    "sqlfiddle-com"
+  ],
+  "Explainshell Com": [
+    "explainshell-com"
+  ],
+  "N8N Io": [
+    "n8n-io"
+  ],
+  "Webhook Site": [
+    "webhook-site"
+  ],
+  "Modal Com": [
+    "modal-com"
+  ],
+  "Browserless Io": [
+    "browserless-io"
+  ],
+  "Cyberchef Io": [
+    "cyberchef-io"
+  ],
+  "Tinywow Com": [
+    "tinywow-com"
+  ],
+  "Magiceraser Io": [
+    "magiceraser-io"
+  ],
+  "Cleanup Pictures": [
+    "cleanup-pictures"
+  ],
+  "Remove Bg": [
+    "remove-bg"
+  ],
+  "Neural Love": [
+    "neural-love"
+  ],
+  "Noiz Ai": [
+    "noiz-ai"
+  ],
+  "Rytr Me": [
+    "rytr-me"
+  ],
+  "123Apps Com": [
+    "123apps-com"
+  ],
+  "Wordle Net": [
+    "wordle-net"
+  ],
+  "Pdfcandy Com": [
+    "pdfcandy-com"
+  ],
+  "Omnitools App": [
+    "omnitools-app"
+  ],
+  "Textalyser Net": [
+    "textalyser-net"
+  ],
+  "Password": [
+    "password"
+  ],
+  "ChatGPT": [
+    "portal-chatgpt"
+  ],
+  "Google Gemini": [
+    "portal-gemini"
+  ],
+  "Groq": [
+    "groq-com"
+  ],
+  "Groq Cloud Console": [
+    "groq-cloud"
+  ],
+  "HuggingFace Chat": [
+    "portal-huggingface"
+  ],
+  "Google AI Studio": [
+    "ai-studio"
+  ],
+  "Perplexity AI": [
+    "portal-perplexity"
+  ],
+  "Poe by Quora": [
+    "poe"
+  ],
+  "OpenRouter": [
+    "openrouter"
+  ],
+  "Together AI": [
+    "together-ai"
+  ],
+  "Replicate": [
+    "replicate-com"
+  ],
+  "Google Colab": [
+    "colab"
+  ],
+  "Ollama": [
+    "ollama-com"
+  ],
+  "NotebookLM": [
+    "portal-notebooklm"
+  ],
+  "ElevenLabs": [
+    "elevenlabs"
+  ],
+  "Bolt.new": [
+    "bolt"
+  ],
+  "v0.dev": [
+    "v0"
+  ],
+  "Lovable": [
+    "lovable"
+  ],
+  "Cursor": [
+    "cursor"
+  ],
+  "Windsurf": [
+    "windsurf"
+  ],
+  "Mistral AI": [
+    "mistral"
+  ],
+  "DeepSeek": [
+    "portal-deepseek"
+  ],
+  "Suno AI": [
+    "suno"
+  ],
+  "Ideogram": [
+    "ideogram"
+  ],
+  "Gamma": [
+    "gamma"
+  ],
+  "Leonardo AI": [
+    "leonardo"
+  ],
+  "Shodan": [
+    "shodan-io"
+  ],
+  "VirusTotal": [
+    "virustotal-com"
+  ],
+  "Censys": [
+    "censys"
+  ],
+  "Have I Been Pwned": [
+    "haveibeenpwned"
+  ],
+  "URLScan.io": [
+    "urlscan"
+  ],
+  "Security Headers": [
+    "securityheaders"
+  ],
+  "CyberChef": [
+    "cyberchef"
+  ],
+  "Pentest-Tools": [
+    "pentest-tools"
+  ],
+  "Exploit-DB": [
+    "exploit-db"
+  ],
+  "IntelTechniques": [
+    "inteltechniques-com"
+  ],
+  "Epieos": [
+    "epieos-com"
+  ],
+  "RequestRepo": [
+    "requestrepo-com"
+  ],
+  "Caido": [
+    "caido"
+  ],
+  "ProjectDiscovery Cloud": [
+    "nuclei-cloud"
+  ]
+}

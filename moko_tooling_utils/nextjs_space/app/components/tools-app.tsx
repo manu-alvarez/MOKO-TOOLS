@@ -6,6 +6,7 @@ import { Search, Star, Grid3x3, List, Sparkles } from 'lucide-react'
 import type { ToolsData, Tool, Category } from '@/lib/types'
 import ToolCard from './tool-card'
 import SearchBar from './search-bar'
+import legacyIndex from '@/lib/legacy-favorites-map.json'
 
 interface ToolsAppProps {
   initialData: ToolsData
@@ -17,6 +18,8 @@ export default function ToolsApp({ initialData }: ToolsAppProps) {
   const [selectedCategories, setSelectedCategories] = useState<string[]>([])
   const [favorites, setFavorites] = useState<string[]>([])
   const [favoritesLoaded, setFavoritesLoaded] = useState(false)
+  const [backupStatus,setBackupStatus]=useState('')
+  const legacyMap:Record<string,string[]> = legacyIndex
   const [showFavoritesOnly, setShowFavoritesOnly] = useState(false)
   const [viewMode, setViewMode] = useState<'grid' | 'list'>('grid')
   const [activeView, setActiveView] = useState<'home' | 'category' | 'search'>('home')
@@ -24,13 +27,15 @@ export default function ToolsApp({ initialData }: ToolsAppProps) {
 
   // Cargar favoritos del localStorage al montar
   useEffect(() => {
-    const savedFavorites = localStorage?.getItem?.('moko-favorites')
+    let savedFavorites:string|null=null
+    try { savedFavorites=localStorage.getItem('moko-favorites') } catch {setBackupStatus('Almacenamiento no disponible.');return}
     if (savedFavorites) {
       try {
         const parsed = JSON.parse(savedFavorites ?? '[]')
-        setFavorites(Array.isArray(parsed) ? parsed.filter((id): id is string => typeof id === 'string') : [])
+        if(!Array.isArray(parsed)||parsed.some(id=>typeof id!=='string'))throw Error('Favoritos inválidos')
+        setFavorites(parsed)
       } catch (error) {
-        console.error('Error loading favorites:', error)
+        setBackupStatus('Favoritos antiguos no válidos; se han conservado sin sobrescribir.'); return
       }
     }
     setFavoritesLoaded(true)
@@ -39,10 +44,23 @@ export default function ToolsApp({ initialData }: ToolsAppProps) {
   // Guardar favoritos en localStorage
   useEffect(() => {
     if (favoritesLoaded) {
-      localStorage.setItem('moko-favorites', JSON.stringify(favorites))
+      try{localStorage.setItem('moko-favorites', JSON.stringify(favorites))}catch{setBackupStatus('No se pudo guardar en el dispositivo.')}
     }
   }, [favorites, favoritesLoaded])
   
+  function mergeFavorites(data:unknown,legacy:boolean){
+    if(!favoritesLoaded)throw Error('No se han cargado los favoritos originales.')
+    if(!Array.isArray(data)||data.length>5000||data.some(x=>typeof x!=='string'||x.length>300))throw Error('Formato no válido')
+    const ids=new Set(initialData.categories.flatMap(c=>c.tools.map(t=>t.id)))
+    const lookup=(n:string)=>Object.prototype.hasOwnProperty.call(legacyMap,n)?legacyMap[n]:[]
+    const mapped=legacy?data.flatMap(n=>lookup(n)):data.filter(id=>ids.has(id))
+    const unresolved=legacy?data.filter(n=>!lookup(n).length).length:data.filter(id=>!ids.has(id)).length
+    if(!window.confirm('¿Añadir '+new Set(mapped).size+' favoritos reconocidos sin eliminar los existentes?'))return
+    setFavorites(prev=>[...new Set([...prev,...mapped])]);setBackupStatus('Favoritos añadidos. '+unresolved+' sin identificar; conserva tu copia original.')
+  }
+  function importLegacy(){try{const raw=localStorage.getItem('moko_favorites');if(!raw)throw Error('No hay favoritos del catálogo alternativo en este origen.');mergeFavorites(JSON.parse(raw),true)}catch(e){setBackupStatus(e instanceof Error?e.message:'No se pudo importar')}}
+  function exportFavorites(){const blob=new Blob([JSON.stringify({version:1,kind:'moko-ids',favorites},null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='moko-favorites.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
+  async function importFile(file?:File){if(!file)return;try{if(file.size>500000)throw Error('Archivo demasiado grande');const v=JSON.parse(await file.text());if(v.version!==1||!['moko-ids','moko-names'].includes(v.kind))throw Error('Formato no válido');mergeFavorites(v.favorites,v.kind==='moko-names')}catch(e){setBackupStatus(e instanceof Error?e.message:'No se pudo importar')}}
   // Toggle favorito
   const toggleFavorite = (toolId: string) => {
     setFavorites((prev) => {
@@ -348,6 +366,7 @@ export default function ToolsApp({ initialData }: ToolsAppProps) {
         )}
       </motion.button>
       
+      <section className="max-w-7xl mx-auto px-4 mt-8"><details className="glass-card p-4 rounded-xl text-sm"><summary>Mis favoritos · copia e importación</summary><p className="text-white/60 py-2">Se guardan en este navegador. Importar añade, nunca reemplaza los favoritos actuales.</p><div className="flex gap-2 flex-wrap"><button className="glass-card px-3 py-2" disabled={!favoritesLoaded} onClick={exportFavorites}>Exportar</button><button className="glass-card px-3 py-2" disabled={!favoritesLoaded} onClick={importLegacy}>Añadir favoritos de la edición alternativa</button><label className="glass-card px-3 py-2 cursor-pointer">Importar JSON<input type="file" accept="application/json,.json" hidden disabled={!favoritesLoaded} onChange={e=>{void importFile(e.target.files?.[0]);e.target.value=''}} /></label></div><p role="status" className="text-white/70 mt-2">{backupStatus}</p></details></section>
       {/* Footer Minimalista */}
       <footer className="w-full mt-10 py-8 border-t border-[var(--glass-border)]">
         <div className="max-w-7xl mx-auto px-4 flex justify-center">
