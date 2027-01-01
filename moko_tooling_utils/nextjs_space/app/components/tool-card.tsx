@@ -119,6 +119,8 @@ export default function ToolCard({ tool, isFavorite, onToggleFavorite, index, vi
               e.stopPropagation()
               onToggleFavorite(tool?.id ?? '')
             }}
+            aria-label={`${isFavorite ? 'Quitar de favoritos' : 'Añadir a favoritos'} ${tool?.name ?? ''}`}
+            aria-pressed={isFavorite}
             className={`p-2 rounded-xl transition-smooth ${
               isFavorite
                 ? 'bg-[var(--accent-yellow)] shadow-lg shadow-yellow-500/20'
@@ -139,6 +141,7 @@ export default function ToolCard({ tool, isFavorite, onToggleFavorite, index, vi
               e.stopPropagation()
               handleShare()
             }}
+            aria-label={`Compartir ${tool?.name ?? 'herramienta'}`}
             className="p-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/5 transition-smooth"
           >
             {copied ? (
